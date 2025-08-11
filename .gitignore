@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# File chứa biến môi trường
+.env
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Thư mục do IDE/OS tạo
+.DS_Store
+Thumbs.db
